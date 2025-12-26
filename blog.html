@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Блог — Мой Dev-блог</title>
+    <meta name="description" content="Записи о программировании, самообучении и жизни разработчика." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="theme-dark">
+    <div class="app-shell">
+      <header class="top-bar">
+        <div class="window-controls">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <div class="top-bar-title">dev-blog / blog.tsx</div>
+        <div class="top-bar-actions">
+          <button id="searchButton" class="search-button" data-tooltip="Поиск (Ctrl+K)" aria-label="Search">
+            <span>🔍</span>
+            <span class="search-shortcut">Ctrl+K</span>
+          </button>
+          <div class="social-links" id="socialLinks"></div>
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" data-tooltip="Переключить тему">
+            <span class="theme-toggle-icon">🌙</span>
+          </button>
+        </div>
+      </header>
+
+      <nav class="side-nav">
+        <div class="side-nav-section">
+          <div class="side-nav-title">src/</div>
+          <a href="index.html" class="side-nav-link">Home.tsx</a>
+          <a href="about.html" class="side-nav-link">About.tsx</a>
+          <a href="projects.html" class="side-nav-link">Projects.tsx</a>
+          <a href="blog.html" class="side-nav-link active">Blog.tsx</a>
+          <a href="contact.html" class="side-nav-link">Contact.tsx</a>
+        </div>
+      </nav>
+
+      <main class="main-pane">
+        <section class="hero">
+          <p class="hero-eyebrow">// blog & notes</p>
+          <h1 class="hero-title">
+            <span class="hero-code">type</span>
+            <span class="hero-code hero-var">Post</span>
+            <span class="hero-code">=</span>
+            <span class="hero-code">{'{ title: string; tags: string[]; '}</span>
+            <span class="hero-code hero-string">"…"</span>
+            <span class="hero-code"> };</span>
+          </h1>
+          <p class="hero-subtitle">
+            Здесь будут твои заметки: о технологиях, решённых задачах, ошибках, которые ты нашёл, и о том,
+            как ты учишься программированию.
+          </p>
+        </section>
+
+        <section class="grid">
+          <article class="card fade-in">
+            <h2 class="card-title">Как я начал программировать</h2>
+            <p class="card-text">
+              Пост‑история: с чего ты начал, какие были первые языки, какие сложности встретил и что тебя
+              "зацепило" в разработке.
+            </p>
+            <p class="card-text">
+              <code>Теги: #личное #карьера</code>
+            </p>
+          </article>
+
+          <article class="card fade-in">
+            <h2 class="card-title">Инструменты, без которых я не сижу за ПК</h2>
+            <p class="card-text">
+              IDE, плагины, утилиты, сайты — всё, что помогает тебе писать код быстрее и аккуратнее.
+            </p>
+            <p class="card-text">
+              <code>Теги: #tools #productivity</code>
+            </p>
+          </article>
+
+          <article class="card fade-in">
+            <h2 class="card-title">Конспекты по учёбе</h2>
+            <p class="card-text">
+              Идеальное место для заметок по курсам, лекциям, книгам и задачам, которые ты решаешь — чтобы
+              к ним легко вернуться.
+            </p>
+            <p class="card-text">
+              <code>Теги: #learning #конспекты</code>
+            </p>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+      <div class="search-modal-content">
+        <div class="search-input-wrapper">
+          <span>🔍</span>
+          <input type="text" class="search-input" id="searchInput" placeholder="Поиск по сайту..." autocomplete="off" />
+          <button class="search-shortcut" id="closeSearch">Esc</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+
+    <div class="progress-indicator" id="progressIndicator"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

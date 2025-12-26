@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Проекты — Мой Dev-блог</title>
+    <meta name="description" content="Подборка моих проектов и пет-проектов." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="theme-dark">
+    <div class="app-shell">
+      <header class="top-bar">
+        <div class="window-controls">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <div class="top-bar-title">dev-blog / projects.tsx</div>
+        <div class="top-bar-actions">
+          <button id="searchButton" class="search-button" data-tooltip="Поиск (Ctrl+K)" aria-label="Search">
+            <span>🔍</span>
+            <span class="search-shortcut">Ctrl+K</span>
+          </button>
+          <div class="social-links" id="socialLinks"></div>
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" data-tooltip="Переключить тему">
+            <span class="theme-toggle-icon">🌙</span>
+          </button>
+        </div>
+      </header>
+
+      <nav class="side-nav">
+        <div class="side-nav-section">
+          <div class="side-nav-title">src/</div>
+          <a href="index.html" class="side-nav-link">Home.tsx</a>
+          <a href="about.html" class="side-nav-link">About.tsx</a>
+          <a href="projects.html" class="side-nav-link active">Projects.tsx</a>
+          <a href="blog.html" class="side-nav-link">Blog.tsx</a>
+          <a href="contact.html" class="side-nav-link">Contact.tsx</a>
+        </div>
+      </nav>
+
+      <main class="main-pane">
+        <section class="hero">
+          <p class="hero-eyebrow">// pet & work projects</p>
+          <h1 class="hero-title">
+            <span class="hero-code">const</span>
+            <span class="hero-code hero-var">projects</span>
+            <span class="hero-code">=</span>
+            <span class="hero-code">[</span>
+            <span class="hero-code hero-string">"side‑projects"</span>,
+            <span class="hero-code hero-string">"учёба"</span>,
+            <span class="hero-code hero-string">"работа"</span>
+            <span class="hero-code">];</span>
+          </h1>
+          <p class="hero-subtitle">
+            Здесь ты покажешь, над чем уже поработал: учебные, личные и рабочие проекты с короткими
+            описаниями и ссылками.
+          </p>
+        </section>
+
+        <section class="grid">
+          <article class="card fade-in">
+            <h2 class="card-title">Проект 1</h2>
+            <p class="card-text">
+              Краткое описание проекта: какую задачу решает, какие технологии используются, чему ты научился,
+              пока его делал.
+            </p>
+            <p class="card-text">
+              <code>Стек: HTML, CSS, JS</code>
+            </p>
+          </article>
+
+          <article class="card fade-in">
+            <h2 class="card-title">Проект 2</h2>
+            <p class="card-text">
+              Ещё один пример: пет‑проект, лабораторная, фриланс‑заказ или что‑то, чем ты особенно гордишься.
+            </p>
+            <p class="card-text">
+              <code>Стек: React, Node.js, API</code>
+            </p>
+          </article>
+
+          <article class="card fade-in">
+            <h2 class="card-title">И ещё</h2>
+            <p class="card-text">
+              Можно добавить больше карточек, сгруппировать проекты по типам или отдельно выделить 1–2
+              "кейса" с подробным разбором.
+            </p>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+      <div class="search-modal-content">
+        <div class="search-input-wrapper">
+          <span>🔍</span>
+          <input type="text" class="search-input" id="searchInput" placeholder="Поиск по сайту..." autocomplete="off" />
+          <button class="search-shortcut" id="closeSearch">Esc</button>
+        </div>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+
+    <div class="progress-indicator" id="progressIndicator"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

@@ -1,0 +1,214 @@
+{
+  "site": {
+    "title": "Мой Dev-блог",
+    "description": "Персональный сайт и блог разработчика.",
+    "searchEnabled": true,
+    "socialLinks": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com",
+        "icon": "🔗"
+      },
+      {
+        "name": "Telegram",
+        "url": "https://t.me",
+        "icon": "✈️"
+      },
+      {
+        "name": "Email",
+        "url": "mailto:example@email.com",
+        "icon": "📧"
+      }
+    ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "// привет, мир",
+      "code": {
+        "keyword": "const",
+        "variable": "me",
+        "value": "Genor"
+      },
+      "subtitle": "Я разработчик, который любит чистый код, понятные интерфейсы и делиться тем, чему учусь, мне 19 лет и я из России, в свободное время занимаюсь спортом и программированием, изучаю Python, JavaScript, HTML, CSS, SQL, и другие технологии",
+      "actions": [
+        {
+          "text": "ViewProjects()",
+          "href": "projects.html",
+          "type": "primary"
+        },
+        {
+          "text": "ReadBlog()",
+          "href": "blog.html",
+          "type": "ghost"
+        }
+      ]
+    },
+    "cards": [
+      {
+        "title": "Обо мне",
+        "icon": "👤",
+        "text": "большую часть моего времени я занимаюсь программированием, изучаю Python, JavaScript, HTML, CSS, SQL, и другие технологии а так же играми",
+        "link": {
+          "text": "Читать подробнее →",
+          "href": "about.html"
+        }
+      },
+      {
+        "title": "Проекты",
+        "icon": "💼",
+        "text": "это будет позже",
+        "link": {
+          "text": "Открыть проекты →",
+          "href": "projects.html"
+        }
+      },
+      {
+        "title": "Блог",
+        "icon": "📝",
+        "text": "Заметки о программировании, инструментах, самообучении и просто о жизни разработчика.",
+        "link": {
+          "text": "К постам →",
+          "href": "blog.html"
+        }
+      },
+      {
+        "title": "Контакты",
+        "icon": "📬",
+        "text": "Свяжись со мной через форму обратной связи или социальные сети. Всегда открыт к новым проектам и общению.",
+        "link": {
+          "text": "Связаться →",
+          "href": "contact.html"
+        }
+      },
+      {
+        "title": "Навыки",
+        "icon": "⚡",
+        "text": "Технологии и инструменты, с которыми я работаю: Python, JavaScript, HTML, CSS, SQL и другие.",
+        "link": {
+          "text": "Узнать больше →",
+          "href": "about.html"
+        }
+      },
+      {
+        "title": "Образование",
+        "icon": "🎓",
+        "text": "Учусь в колледже на системного администратора, параллельно изучаю программирование и разработку.",
+        "link": {
+          "text": "Подробнее →",
+          "href": "about.html"
+        }
+      }
+    ],
+    "terminal": {
+      "command": "npm run build",
+      "messages": [
+        "✔ site compiled successfully",
+        "✔ last deploy: not yet — в процессе создания :)"
+      ]
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "// about me",
+      "code": {
+        "keyword": "function",
+        "variable": "AboutMe",
+        "params": "()"
+      },
+      "subtitle": "я пока что думаю что тут оставить"
+    },
+    "cards": [
+      {
+        "title": "Кто я",
+        "text": "На данный момент я учусь в колледже на системного администратора, и в свободное время занимаюсь программированием и играми"
+      },
+      {
+        "title": "Стек и интересы",
+        "text": "Программирование на Python, JavaScript, HTML, CSS, SQL, и обычная жизнь"
+      },
+      {
+        "title": "Сейчас я",
+        "text": "Сейчас я занимаюсь проектом по разработке движка для игры"
+      }
+    ]
+  },
+  "projects": {
+    "hero": {
+      "eyebrow": "// pet & work projects",
+      "code": {
+        "keyword": "const",
+        "variable": "projects",
+        "value": ["side‑projects", "учёба", "работа"]
+      },
+      "subtitle": "пока что позже"
+    },
+    "cards": [
+      {
+        "title": "Проект 1",
+        "text": "Краткое описание проекта: какую задачу решает, какие технологии используются, чему ты научился, пока его делал.",
+        "stack": "HTML, CSS, JS"
+      },
+      {
+        "title": "Проект 2",
+        "text": "Ещё один пример: пет‑проект, лабораторная, фриланс‑заказ или что‑то, чем ты особенно гордишься.",
+        "stack": "React, Node.js, API"
+      },
+      {
+        "title": "И ещё",
+        "text": "Можно добавить больше карточек, сгруппировать проекты по типам или отдельно выделить 1–2 \"кейса\" с подробным разбором."
+      }
+    ]
+  },
+  "blog": {
+    "hero": {
+      "eyebrow": "// blog & notes",
+      "code": {
+        "keyword": "type",
+        "variable": "Post",
+        "value": "{ title: string; tags: string[]; ... }"
+      },
+      "subtitle": "Здесь будут твои заметки: о технологиях, решённых задачах, ошибках, которые ты нашёл, и о том, как ты учишься программированию."
+    },
+    "posts": []
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "// let's talk",
+      "code": {
+        "keyword": "const",
+        "variable": "contact",
+        "value": "{ email, telegram }"
+      },
+      "subtitle": "Здесь можно добавить форму для связи и ссылки на твои основные социальные сети и профили разработчика."
+    },
+    "form": {
+      "enabled": true,
+      "fields": [
+        {
+          "name": "name",
+          "label": "Имя",
+          "type": "text",
+          "required": true,
+          "placeholder": "Ваше имя"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true,
+          "placeholder": "your@email.com"
+        },
+        {
+          "name": "message",
+          "label": "Сообщение",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "Напишите ваше сообщение..."
+        }
+      ],
+      "submitText": "Отправить",
+      "successMessage": "Спасибо! Ваше сообщение отправлено."
+    }
+  }
+}
+
